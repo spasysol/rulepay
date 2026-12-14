@@ -1,0 +1,15 @@
+# Secrets — never commit keys, mnemonics, passwords or env files
+.gnokey/
+*.mnemonic
+*seed*
+*password*
+.env
+.env.*
+!.env.example
+
+# Local toolchain and transaction scratch
+toolchain/
+bin/
+txs/
+data/
+node_modules/
